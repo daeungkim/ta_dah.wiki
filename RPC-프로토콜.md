@@ -48,6 +48,8 @@
 * gRPC의 장점으로 성능에 대해 말하는데, 성능상의 이점이 RPC를 사용하기 때문에 오는것인지, Protobuf와 HTTP/2 ~~stream~~에서 오는것인지 잘 모르겠음
     * 잠정적으로 gRPC의 이점이 RPC가 아닌 Protobuf와 HTTP/2에서 오는것이라 판단하고 있음
 * 타다의 경우 일부 HTTP/2 API를 사용 하고, 일부 gRPC를 사용하고 있는것으로 보인다. 왜 모두 gRPC를 사용하지 않는것일까?
+* 모빌리티 서비스의 경우 주로 모바일 환경에서 사용하므로,Protobuf 사용에 이점이 있었을듯
+    * Protobuf의 경우 JSON보다 적은 CPU파워로 빠르게 직렬화/역직렬화를 수행할 수 있음
 ## 참고
 * [RPC 프로토콜](http://www.ktword.co.kr/test/view/view.php?m_temp1=1797)
 * [RPC와 IPC의 차이](https://stackoverflow.com/questions/2161674/is-there-a-difference-between-rpc-and-ipc)
