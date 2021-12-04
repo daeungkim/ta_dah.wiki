@@ -67,3 +67,4 @@
 * [REST vs GralhQL vs RPC](https://medium.com/devops-dudes/graphql-vs-rest-vs-grpc-411a0a60d18d)
 * [마이크로 서비스 아키텍처의 통신](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/communication-in-microservice-architecture)
 * [gRPC](https://www.wallarm.com/what/the-concept-of-grpc)
+* [REST와 gRPC 퍼포먼스 비교](https://medium.com/swlh/performance-comparison-on-spring-rest-vs-grpc-unary-and-stream-processing-4ea032777051)
